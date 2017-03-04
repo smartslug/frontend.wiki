@@ -2,9 +2,14 @@
 ### 1、参考了[smartslug/ngmqtt](https://github.com/smartslug/ngmqtt)
 ### 2、使用方法 
 Download the package:
+
 download using npm: npm install ngmqtt
+
 download using bower: bower install ngmqtt
+
 Modify your application to include ngmqtt in your application dependencies.
+
+
 Example:
 
 '
