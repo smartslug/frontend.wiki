@@ -49,9 +49,13 @@ Example:
 ### 1、参考[angularJS-socketIO](https://github.com/smartslug/angularJS-socketIO)
 ### 2、使用方法
 1、在frontend\bower_components夹下创建一个新文件夹angularsocket,复制socket.io-1.3.2.js和angular-socket.js文件到angularsocket文件夹下
+
 2、修改index.html 添加
+
     <script src="bower_components/angularsocket/angular-socket.js"></script>
+
     <script src="bower_components/angularsocket/socket.io-1.3.2.js"></script>
+
 3、
 `    var app = angular.module('myApp', [ 'socket.io' ]);`
         
